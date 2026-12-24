@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎓 Student Result Management</title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+
+<body>
+    <header>
+        <h1>🧑‍🎓 Student Result Management</h1>
+        <p>Manage Student Marks,Grades & Performance</p>
+    </header>
+
+    <main class="container">
+        <section class="stats">
+            <div class="card">
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+            </div>
+            <div class="card">
+                <h3>Passed Students</h3>
+                <h2 id="passedStudents">0</h2>
+            </div>
+            <div class="card">
+                <h3>Failed Students</h3>
+                <h2 id="failedStudents">0</h2>
+            </div>
+            <div class="card">
+                <h3>Class Average</h3>
+                <h2 id="classAverage">0%</h2>
+            </div>
+
+        </section>
+
+        <section class="topper-box">
+            <h2>🏆 Class Topper</h2>
+            <h3 id="topperName">-</h3>
+            <p id="topperPercentage">0%</p>
+
+        </section>
+
+        <section class="search-section">
+            <h2>Search Student</h2>
+            <div class="search-box">
+                <input type="number" id="searchRoll" placeholder="Enter Roll Number">
+                <button onclick="searchStudent()">Search</button>
+            </div>
+            <div id="searchResult"></div>
+        </section>
+
+        <section class="table-section">
+            <h2>All Student Results</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll No.</th>
+                            <th>Name</th>
+                            <th>Hindi</th>
+                            <th>English</th>
+                            <th>Maths</th>
+                            <th>Science</th>
+                            <th>Computer</th>
+                            <th>Total</th>
+                            <th>Percentage</th>
+                            <th>Grade</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="extra-section">
+            <h2>📊 Class Performance</h2>
+
+            <div id="gradeCounts"></div>
+
+            <h3>Failed Students</h3>
+            <div id="failedList"></div>
+
+            <h3>Students Above 75%</h3>
+            <div id="above75"></div>
+
+            <h3>Second Highest Percentage</h3>
+            <div id="secondHighest"></div>
+
+            <h3>Students in Reverse Order</h3>
+            <div id="reverseList"></div>
+
+            <h3>Subject Average Marks</h3>
+            <div id="subjectAverage"></div>
+
+            <h3>Highest and Lowest Percentage</h3>
+            <div id="highestLowest"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p> &copy; 2026 Result Management System </p>
+    </footer>
+
+
+    <script src="./Student-Result-Management.js"></script>
+
+</body>
+
+</html>
